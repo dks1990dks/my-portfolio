@@ -8,7 +8,10 @@ function FeaturedProject() {
 
         <div className="glass rounded-3xl overflow-hidden grid lg:grid-cols-2">
           <div className="bg-white h-96">
-            <img src="/storePage.png" alt="E-commerce platform homepage mockup showing vendor storefront layout with product cards and analytics panels in a polished dashboard environment" />
+            <img
+  src={`${import.meta.env.BASE_URL}storePage.png`}
+  alt="E-commerce platform homepage mockup showing vendor storefront layout with product cards and analytics panels in a polished dashboard environment"
+/>
           </div>
 
           <div className="p-10">

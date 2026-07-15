@@ -9,15 +9,17 @@ function FeaturedProject() {
         <div className="glass rounded-3xl overflow-hidden grid lg:grid-cols-2">
           <div className="bg-white h-96">
             <img
-  src={`${import.meta.env.BASE_URL}storePage.png`}
-  alt="E-commerce platform homepage mockup showing vendor storefront layout with product cards and analytics panels in a polished dashboard environment"
-/>
+              src={`${import.meta.env.BASE_URL}storePage.png`}
+              alt="E-commerce platform homepage mockup showing vendor storefront layout with product cards and analytics panels in a polished dashboard environment"
+            />
           </div>
 
           <div className="p-10">
             <p className="text-sky-400">E-commerce SaaS</p>
 
-            <h3 className="text-4xl font-bold mt-4">Multi Vendor Platform</h3>
+            <h3 className="text-4xl font-bold mt-4">
+              Multi Vendor Platform
+            </h3>
 
             <p className="text-slate-300 mt-6">
               Complete e-commerce management system with analytics, inventory,
@@ -26,9 +28,7 @@ function FeaturedProject() {
 
             <div className="flex gap-3 mt-8">
               <span className="bg-sky-500 px-4 py-2 rounded">React</span>
-
               <span className="bg-sky-500 px-4 py-2 rounded">Tailwind</span>
-
               <span className="bg-sky-500 px-4 py-2 rounded">Node.js</span>
             </div>
 

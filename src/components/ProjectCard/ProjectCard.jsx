@@ -2,10 +2,13 @@ import { Link } from "react-router-dom";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 function ProjectCard({ project }) {
+  // Construct a safe fallback URL using Vite's BASE_URL env variable
+  const fallbackImage = `${import.meta.env.BASE_URL}storePage.png`;
+
   // Safely look for the first image in the array, fallback to default if missing
   const cardImage = project.images && project.images.length > 0 
     ? project.images[0] 
-    : "/storePage.png";
+    : fallbackImage;
 
   return (
     <div className="glass rounded-3xl overflow-hidden">
@@ -16,7 +19,7 @@ function ProjectCard({ project }) {
         className="h-60 w-full object-fill transition-all duration-300 hover:scale-105"
         onError={(e) => {
           e.currentTarget.onerror = null;
-          e.currentTarget.src = "/storePage.png";
+          e.currentTarget.src = fallbackImage;
         }}
       />
 
@@ -46,6 +49,7 @@ function ProjectCard({ project }) {
           <a
             href={project.github}
             target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2"
           >
             <FaGithub />
@@ -55,6 +59,7 @@ function ProjectCard({ project }) {
           <a
             href={project.live}
             target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2"
           >
             <FaExternalLinkAlt />

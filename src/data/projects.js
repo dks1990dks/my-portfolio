@@ -5,17 +5,16 @@ export const projects = [
     title: "E-commerce SaaS",
     category: "SaaS",
     images: [
-      "/storePage.png",
-      "/adminDashboard.png",
-      "/productPage.png",  
-      "/productDetailPage.png",
-      "/categoryPage.png",
-      "/loginPage.png",
-      "/storeSettingsPage.png",
+      `${import.meta.env.BASE_URL}storePage.png`,
+      `${import.meta.env.BASE_URL}adminDashboard.png`,
+      `${import.meta.env.BASE_URL}productPage.png`,  
+      `${import.meta.env.BASE_URL}productDetailPage.png`,
+      `${import.meta.env.BASE_URL}categoryPage.png`,
+      `${import.meta.env.BASE_URL}loginPage.png`,
+      `${import.meta.env.BASE_URL}storeSettingsPage.png`,
     ],
     description:
       "Designed and developed a full-stack multi-tenant e-commerce SaaS platform that enables retailers to create their own branded online product catalog without any coding. Each registered business receives a dedicated storefront with a unique URL, allowing them to showcase products, manage inventory, and receive customer inquiries through WhatsApp.",
-    // Added "How to Use" textual steps
     usage: [
       "Navigate to the Live Demo and register a new vendor account or use test credentials.",
       "Go to 'Store Settings' to configure your custom storefront branding, domain layout, and payment options.",
@@ -57,9 +56,9 @@ export const projects = [
     title: "Order Tracking & Dispatch Dashboard",
     category: "Dashboard",
     images: [
-      "/dispatchdashboard.png",
-      "/dispatchdashboard1.png",
-      "/dispatchdashboard2.png"
+      `${import.meta.env.BASE_URL}dispatchdashboard.png`,
+      `${import.meta.env.BASE_URL}dispatchdashboard1.png`,
+      `${import.meta.env.BASE_URL}dispatchdashboard2.png`
     ],
     description:
       "A powerful Excel-based dashboard to track orders, manage dispatches, calculate balance quantity, and export professional reports in seconds. ✔ Ready-to-use Order Tracking Dashboard   ✔ Excel upload system   ✔ Multi-dispatch tracking logic   ✔ Auto balance quantity calculation   ✔ Status tracking (Completed / Partial / Pending)   ✔ Export to Excel & PDF reports   ✔ Clean professional UI   ✔ Sample Excel template   ✔ Lifetime access.",
@@ -84,8 +83,7 @@ export const projects = [
     title: "Trading Dashboard",
     category: "Dashboard",
     images: [
-      "/tradingdashboard.png",
-      
+      `${import.meta.env.BASE_URL}tradingdashboard.png`
     ],
     description:
       "Live stock market dashboard with charts.",
@@ -108,7 +106,7 @@ export const projects = [
     title: "School LMS",
     category: "Education",
     images: [
-      "/loginPage.png"
+      `${import.meta.env.BASE_URL}loginPage.png`
     ],
     description:
       "Learning management system for schools.",
